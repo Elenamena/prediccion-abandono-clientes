@@ -7,8 +7,8 @@ Instalación:
 2. Abrir una terminal en la carpeta del proyecto. 
 3. Instalar las librerías necesarias con el comando: pip install -r requirements.txt 
 
-Entrenamiento 
+Entrenamiento:  
 El entrenamiento se realizará ejecutando el archivo de Python del proyecto. Cuando se desarrolle el código, se podrá ejecutar con: python src/entrenar.py 
 
-Predicciones 
+Predicciones:  
 El programa analizará los datos de un cliente y mostrará si puede abandonar el servicio o si probablemente continuará. 
